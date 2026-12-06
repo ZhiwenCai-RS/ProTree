@@ -14,7 +14,7 @@ tqdm
 ``````
 inputs
 └── <train>
-    ├── meta.json # meta information of training datasets
+    ├── metadata.json # meta information of training datasets
     ├── img  # vhr google earth images
     │ ├── G00001.tif
     │ ├── G00002.tif
