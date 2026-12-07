@@ -1,7 +1,6 @@
 import os
 import torch
 from utils import ori_train
-from utils.BalancedDataParallel import BalancedDataParallel
 from model import eganet
 
 torch.backends.cudnn.benchmark = True
