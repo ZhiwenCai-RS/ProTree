@@ -1,4 +1,6 @@
-## Data format
+## Data Format
+``````
+inputs
 └── <train>
     ├── metadata.json # meta information of training datasets
     ├── img  # vhr google earth images
