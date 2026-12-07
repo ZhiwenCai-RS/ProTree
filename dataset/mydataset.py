@@ -14,9 +14,6 @@ import json
 # import geopandas as gpd
 from rasterio.windows import Window
 
-
-
-
 class MyDataset(Dataset):
     def __init__(self, root_dir, data_aug=True, label_subdir='ref', esa_binary=False):
         self.img_path = glob.glob(os.path.join(root_dir,'img/*.tif'))
@@ -28,7 +25,6 @@ class MyDataset(Dataset):
         self.lbl_path.sort()
 
         self.img_path = np.array(self.img_path)
-
         self.lbl_path = np.array(self.lbl_path)
 
         with open(os.path.join(root_dir,'metadata.json'),'r') as f:
