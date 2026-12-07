@@ -34,7 +34,7 @@ def refine_label(image, label, radius=7,
     label = np.squeeze(label)
 
     # Initialize binary labels from ESA WorldCover
-    label = np.isin(label, [10, 20, 95]).astype(np.uint8)
+    label = np.isin(label, [10, 95]).astype(np.uint8)
 
     # Extract spectral and textural features
     hsv = rgb2hsv(image, channel_axis=0).transpose(1, 2, 0)
