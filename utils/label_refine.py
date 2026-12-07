@@ -70,8 +70,8 @@ def refine_label(image, label, radius=7,
             (spectral_sim > threshold) &
             (texture_sim > threshold)
         )
-
-        refined_label[uncertain_tree | uncertain_background] = 2
+        # 这里把uncertain pixels设置为2（不参与后续loss计算），也可以设置为255或者其他值。
+        refined_label[uncertain_tree | uncertain_background] = 2 
 
     else:
 
