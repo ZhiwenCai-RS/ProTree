@@ -35,7 +35,7 @@ def sinkhorn_assignment(logits, sinkhorn_iterations=3, epsilon=0.05):
 
 
 class PrototypeMemoryBank(nn.Module):
-    """Two stable semantic branches plus a non-classifying unknown branch."""
+    """Dynamic prototype memory bank."""
 
     BACKGROUND_ID = 0
     TREE_ID = 1
