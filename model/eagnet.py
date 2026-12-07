@@ -9,7 +9,7 @@ class TreeSeg(nn.Module):
         super(TreeSeg,self).__init__()    
 
         self.image_encoder = ResNeSt(in_channels,depth=len(encoder_channels))
-        if pretrained:
+        if pretrained: # 避免网络原因，提前下载resnest权重至本地
             state_dict = torch.load(r'./model_data/resnest50.pth')
             self.image_encoder.load_state_dict(state_dict)
 
